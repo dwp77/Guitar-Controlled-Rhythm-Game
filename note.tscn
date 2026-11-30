@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://jjfmblhv5l7h"]
+
+[ext_resource type="Script" uid="uid://dfu8888u7nvnx" path="res://note.gd" id="1_doocs"]
+
+[node name="Note" type="Area2D" unique_id=1655768338]
+script = ExtResource("1_doocs")
