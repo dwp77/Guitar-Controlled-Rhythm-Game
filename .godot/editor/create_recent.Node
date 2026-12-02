@@ -1,3 +1,5 @@
+TextureRect
+AnimatedSprite2D
 Area2D
 Label
 Node

@@ -1,7 +1,62 @@
 [gd_scene format=3 uid="uid://jjfmblhv5l7h"]
 
 [ext_resource type="Script" uid="uid://dfu8888u7nvnx" path="res://note.gd" id="1_doocs"]
+[ext_resource type="Texture2D" uid="uid://dddy5vmh3ngnt" path="res://assets/Note Animation/0.png" id="2_bx2cm"]
+[ext_resource type="Texture2D" uid="uid://cysr8wjps8weu" path="res://assets/Note Animation/1.png" id="3_n1y5m"]
+[ext_resource type="Texture2D" uid="uid://bhyb4wd72kakg" path="res://assets/Note Animation/2.png" id="4_robvq"]
+[ext_resource type="Texture2D" uid="uid://dijppuiou5hn" path="res://assets/Note Animation/3.png" id="5_cb1ki"]
+[ext_resource type="Texture2D" uid="uid://c17nusfmkxljk" path="res://assets/Note Animation/4.png" id="6_aaflw"]
+[ext_resource type="Texture2D" uid="uid://c6asefdsqm28o" path="res://assets/Note Animation/5.png" id="7_6verc"]
+[ext_resource type="Texture2D" uid="uid://cl2d80xwm2elm" path="res://assets/Note Animation/6.png" id="8_bjct1"]
+[ext_resource type="Texture2D" uid="uid://77vi0is71uef" path="res://assets/Note Animation/7.png" id="9_eqvbe"]
+[ext_resource type="Texture2D" uid="uid://deiw4bvpyg2ve" path="res://assets/Note Animation/8.png" id="10_6juof"]
+[ext_resource type="Texture2D" uid="uid://c07ogt6mtq1o7" path="res://assets/Note Animation/9.png" id="11_r5yul"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_doocs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bx2cm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n1y5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_robvq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cb1ki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aaflw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6verc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bjct1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_eqvbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6juof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_r5yul")
+}],
+"loop": 1,
+"name": &"indicator",
+"speed": 5.0
+}]
 
 [node name="Note" type="Area2D" unique_id=2106726604]
+position = Vector2(341, 332)
 script = ExtResource("1_doocs")
 metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979029009]
+z_index = 2
+z_as_relative = false
+sprite_frames = SubResource("SpriteFrames_doocs")
+animation = &"indicator"

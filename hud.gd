@@ -17,11 +17,11 @@ func go_to_menu():
 	playing = false
 	hide_level()
 	show_menu()
+	$"/root/Main/bg".show()
 	$"/root/Main/Level_Manager".load_levels()
 	text_update()
 
 func hide_menu():
-	$"bg".hide()
 	$"Panel".hide()
 	$"Arrow_left".hide()
 	$"Arrow_right".hide()
@@ -29,7 +29,6 @@ func hide_menu():
 	$"Label".hide()
 
 func show_menu():
-	$"bg".show()
 	$"Panel".show()
 	$"Arrow_left".show()
 	$"Arrow_right".show()
@@ -37,10 +36,10 @@ func show_menu():
 	$"Label".show()
 
 func hide_level():
-	$"Strings".hide()
+	$"/root/Main/Strings".hide()
 
 func show_level():
-	$"Strings".show()
+	$"/root/Main/Strings".show()
 
 func left():
 	if playing == false:

@@ -2,10 +2,22 @@
 
 [ext_resource type="Script" uid="uid://c2hdsoegh70wm" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwwqqwjoticoh" path="res://level_manager.tscn" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://ba5xfmiqu88ox" path="res://assets/background.png" id="2_lquwl"]
+[ext_resource type="Texture2D" uid="uid://c1fpeaj1ujfc1" path="res://assets/strings.png" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bava45nqvvuxk" path="res://hud.tscn" id="3_lquwl"]
 
 [node name="Main" type="Node" unique_id=730373424]
 script = ExtResource("1_h2yge")
+
+[node name="bg" type="TextureRect" parent="." unique_id=883551113]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_lquwl")
+
+[node name="Strings" type="TextureRect" parent="." unique_id=867470236]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_7mycd")
 
 [node name="Level_Manager" parent="." unique_id=1620960934 instance=ExtResource("2_1bvp3")]
 
