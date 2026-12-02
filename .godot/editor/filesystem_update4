@@ -15,3 +15,5 @@ res://levels/level_07.ini
 res://levels/level_08.ini
 res://levels/level_09.ini
 res://levels/level_10.ini
+res://main.gd
+res://note.gd

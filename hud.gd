@@ -5,9 +5,8 @@ var current_selected
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	go_to_menu()
 	current_selected = 0
-	text_update()
+	go_to_menu()
 
 func go_to_level():
 	playing = true
@@ -18,6 +17,8 @@ func go_to_menu():
 	playing = false
 	hide_level()
 	show_menu()
+	$"/root/Main/Level_Manager".load_levels()
+	text_update()
 
 func hide_menu():
 	$"bg".hide()
@@ -62,9 +63,9 @@ func play():
 
 func text_update():
 	# Use current_selected and request info from level_manager
-	var level_name = str( "Test "+str(current_selected) )
-	var level_diff = str( 0 )
-	var level_clear = str( 0 )
+	var level_name = $"/root/Main/Level_Manager".get_lvl_name(current_selected)
+	var level_diff = $"/root/Main/Level_Manager".get_lvl_diff(current_selected)
+	var level_clear = $"/root/Main/Level_Manager".get_lvl_score(current_selected)
 	
 	var format_string = """
 	Level Name: %s
