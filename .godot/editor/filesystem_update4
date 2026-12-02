@@ -1,0 +1,17 @@
+res://hud.tscn
+res://hud.gd
+res://level_manager.tscn
+res://level_manager.gd
+res://note.tscn
+res://main.tscn
+res://levels/level_00.ini
+res://levels/level_01.ini
+res://levels/level_02.ini
+res://levels/level_03.ini
+res://levels/level_04.ini
+res://levels/level_05.ini
+res://levels/level_06.ini
+res://levels/level_07.ini
+res://levels/level_08.ini
+res://levels/level_09.ini
+res://levels/level_10.ini

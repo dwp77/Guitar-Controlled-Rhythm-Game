@@ -40,3 +40,9 @@ texture = ExtResource("6_4q17s")
 offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("7_rftc2")
+
+[node name="Label" type="Label" parent="." unique_id=540564638]
+offset_left = 182.0
+offset_top = 126.0
+offset_right = 629.0
+offset_bottom = 486.0

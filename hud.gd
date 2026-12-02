@@ -1,23 +1,82 @@
 extends CanvasLayer
 
-var playing = false
+var playing
+var current_selected
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	go_to_menu()
-	hide_level()
-	playing = false
+	current_selected = 0
+	text_update()
 
-func hide_level():
-	$"Strings".hide()
+func go_to_level():
+	playing = true
+	hide_menu()
+	show_level()
 
 func go_to_menu():
+	playing = false
+	hide_level()
+	show_menu()
+
+func hide_menu():
+	$"bg".hide()
+	$"Panel".hide()
+	$"Arrow_left".hide()
+	$"Arrow_right".hide()
+	$"Arrow_play".hide()
+	$"Label".hide()
+
+func show_menu():
 	$"bg".show()
 	$"Panel".show()
 	$"Arrow_left".show()
 	$"Arrow_right".show()
 	$"Arrow_play".show()
+	$"Label".show()
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func hide_level():
+	$"Strings".hide()
+
+func show_level():
+	$"Strings".show()
+
+func left():
+	if playing == false:
+		current_selected -= 1
+		if current_selected == -1:
+			current_selected = 10
+	text_update()
+
+func right():
+	if playing == false:
+		current_selected += 1
+		if current_selected == 11:
+			current_selected = 0
+	text_update()
+
+func play():
+	if playing == false:
+		go_to_level()
+		$"/root/Main/Level_Manager".play_level(current_selected)
+
+func text_update():
+	# Use current_selected and request info from level_manager
+	var level_name = str( "Test "+str(current_selected) )
+	var level_diff = str( 0 )
+	var level_clear = str( 0 )
+	
+	var format_string = """
+	Level Name: %s
+	Level Difficulty: %s/5 Stars
+	Best Score: %s/1,000,000"""
+	var actual_string = format_string % [level_name, level_diff, level_clear]
+	$"Label".text = actual_string
+
+func _input(event):
+	if event.is_action_pressed("left"):
+		left()
+	if event.is_action_pressed("right"):
+		right()
+	if event.is_action_pressed("down"):
+		play()
