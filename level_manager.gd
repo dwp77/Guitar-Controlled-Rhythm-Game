@@ -20,7 +20,7 @@ var creating_note_type = "None"
 
 var current_input
 # encoded as x_x
-# Top String is 1_x
+# Top String is 6p_x
 # Open Notes are x_1
 # strings are 1-6, notes are 1-4
 
@@ -196,6 +196,7 @@ func _process(delta: float) -> void:
 		# check if new notes need to be added
 		if playing == true:
 			check_current_cycle()
+			print(current_input)
 		cycle_num += 1
 	else:
 		elapsed_time += delta

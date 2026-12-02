@@ -22,17 +22,17 @@ func set_type(note_ty):
 		var string = int(note_type[0])
 		var fret = int(note_type[2])
 		
-		if string == 1:
+		if string == 6:
 			position.y = 71
-		elif string == 2:
-			position.y = 169
-		elif string == 3:
-			position.y = 268
-		elif string == 4:
-			position.y = 366.5
 		elif string == 5:
+			position.y = 169
+		elif string == 4:
+			position.y = 268
+		elif string == 3:
+			position.y = 366.5
+		elif string == 2:
 			position.y = 465.5
-		elif string == 6:
+		elif string == 1:
 			position.y = 563
 		
 		if fret == 1:
