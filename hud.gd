@@ -47,14 +47,20 @@ func left():
 		current_selected -= 1
 		if current_selected == -1:
 			current_selected = 10
-	text_update()
+		text_update()
 
 func right():
 	if playing == false:
 		current_selected += 1
 		if current_selected == 11:
 			current_selected = 0
-	text_update()
+		text_update()
+
+func reset_score():
+	if playing == false:
+		$"/root/Main/Level_Manager".set_level_score($"/root/Main/Level_Manager".level_paths[current_selected], 0)
+		$"/root/Main/Level_Manager".load_levels()
+		text_update()
 
 func play():
 	if playing == false:
@@ -70,8 +76,11 @@ func text_update():
 	var format_string = """
 	Level Name: %s
 	Level Difficulty: %s/5 Stars
-	Best Score: %s/1,000,000"""
-	var actual_string = format_string % [level_name, level_diff, level_clear]
+	Best Score: %s/1000000
+	
+	
+	(Use 'up arrow' to reset saved score)"""
+	var actual_string = format_string % [level_name, level_diff, int(level_clear)]
 	$"Label".text = actual_string
 
 func _input(event):
@@ -81,3 +90,5 @@ func _input(event):
 		right()
 	if event.is_action_pressed("down"):
 		play()
+	if event.is_action_pressed("up"):
+		reset_score()

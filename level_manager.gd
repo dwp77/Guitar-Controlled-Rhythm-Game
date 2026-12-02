@@ -1,5 +1,7 @@
 extends Node
 
+@export var note_scene: PackedScene
+
 var playing = false
 var playing_level = "None"
 var elapsed_time = 0.0
@@ -13,6 +15,8 @@ var level_notes = []
 
 var ongoing_notes = []
 var current_score = 0
+var score_adder = 0.0
+var creating_note_type = "None"
 
 var current_input
 # encoded as x_x
@@ -31,28 +35,56 @@ func play_level(lvl_num):
 	playing = true
 	playing_level = lvl_num
 	cycle_num = 0
+	var total_notes = len(level_notes[playing_level]) - 1
+	if total_notes == 0:
+		score_adder = 0
+	else:
+		score_adder = 1000000.0 / total_notes
 
-func pass_func():
-	pass
+func note_scored():
+	current_score += score_adder
+
+func check_scored(note_type, index):
+	#print(note_type, " at ", index)
+	ongoing_notes.remove_at(index)
+	#print(ongoing_notes)
+	if note_type == "END":
+		level_ends()
+	if current_input == note_type:
+		note_scored()
+	reset_input()
 
 func check_current_cycle():
 	if level_notes[playing_level].has(cycle_num):
 		var new_note = level_notes[playing_level].get(cycle_num)
-		print(new_note)
 		
-		if new_note == "END":
-			level_ends()
+		# Debugs
+		print("Note: ", new_note)
+		
+		# Real Version: Create the new note
+		var this_note = note_scene.instantiate()
+		add_child(this_note)
+		ongoing_notes.append(this_note)
+		this_note.set_type(new_note)
+		
+		# Degugs
+		#print("Note object: ", this_note, " at ", ongoing_notes.find(this_note))
+		#print(ongoing_notes)
 	else:
 		pass
 
+func set_level_score(level, score):
+	var config = ConfigFile.new()
+	var err = config.load(level)
+	if err == OK:
+		# print("Loaded File for Saving: " + level)
+		# print("Setting Score to: " + str(score))
+		config.set_value("level", "level_passed_score", score)
+		config.save(level)
+
 func level_ends():
 	playing = false
-	var config = ConfigFile.new()
-	var err = config.load(level_paths[playing_level])
-	if err == OK:
-		print("Loaded File for Saving")
-		config.set_value("level", "level_passed_score", current_score)
-		config.save(level_paths[playing_level])
+	set_level_score(level_paths[playing_level], current_score)
 	playing_level = "None"
 	current_score = 0
 	$"/root/Main/HUD".go_to_menu()
@@ -113,7 +145,7 @@ func _input(event):
 		if event.is_action_pressed("6"):
 			current_input = "6_1"
 		if event.is_action_pressed("q"):
-				current_input = "1_2"
+			current_input = "1_2"
 		if event.is_action_pressed("w"):
 			current_input = "2_2"
 		if event.is_action_pressed("e"):
@@ -159,14 +191,11 @@ func _process(delta: float) -> void:
 		elapsed_time = 0.0
 		if playing == true:
 			# step all notes forward
-			for note in ongoing_notes:
-				pass
-			# check if new notes need to be added, or if level ended
+			for note_inst in ongoing_notes:
+				note_inst.advance()
+		# check if new notes need to be added
+		if playing == true:
 			check_current_cycle()
-			# Tests
-			# print(current_input)
-			# if cycle_num > 10:
-			# 	test_play()
 		cycle_num += 1
 	else:
 		elapsed_time += delta
@@ -174,7 +203,3 @@ func _process(delta: float) -> void:
 func test():
 	#print(level_names)
 	pass
-
-func test_play():
-	current_score = 0
-	level_ends()

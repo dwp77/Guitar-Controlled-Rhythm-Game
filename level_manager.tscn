@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dwwqqwjoticoh"]
 
 [ext_resource type="Script" uid="uid://dex7u21yvlyhi" path="res://level_manager.gd" id="1_fvluo"]
+[ext_resource type="PackedScene" uid="uid://jjfmblhv5l7h" path="res://note.tscn" id="2_3maf5"]
 
 [node name="Level_Manager" type="Node" unique_id=1620960934]
 script = ExtResource("1_fvluo")
+note_scene = ExtResource("2_3maf5")
