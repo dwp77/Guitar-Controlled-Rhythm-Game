@@ -12,6 +12,7 @@ var level_names = []
 var level_diffs = []
 var level_scores = []
 var level_notes = []
+var level_audios = []
 
 var ongoing_notes = []
 var current_score = 0
@@ -47,11 +48,25 @@ func play_level(lvl_num):
 	else:
 		score_adder = 1000000.0 / total_notes
 
+func play_music():
+	if level_names[playing_level] == "Prancing in the Plains":
+		$"/root/Main/music_prancing".play()
+	if level_names[playing_level] == "Hike":
+		$"/root/Main/music_hike".play()
+
+func stop_music():
+	var err = OK
+	if level_names[playing_level] == "Prancing in the Plains":
+		err = $"root/Main/Prancing in the Plains".stop()
+	if level_names[playing_level] == "Hike":
+		err = $"root/Main/Hike".stop()
+	if err != OK:
+		pass
+
 func indicate(note_spot):
 	var this_note = note_scene.instantiate()
 	add_child(this_note)
 	this_note.set_type(note_spot, true)
-
 
 func note_scored():
 	current_score += score_adder
@@ -71,7 +86,7 @@ func check_current_cycle():
 		var new_note = level_notes[playing_level].get(cycle_num)
 		
 		# Debugs
-		print("Note: ", new_note)
+		# print("Note: ", new_note)
 		
 		# Real Version: Create the new note
 		var this_note = note_scene.instantiate()
@@ -96,6 +111,7 @@ func set_level_score(level, score):
 
 func level_ends():
 	playing = false
+	stop_music()
 	set_level_score(level_paths[playing_level], current_score)
 	playing_level = "None"
 	current_score = 0
@@ -223,22 +239,22 @@ func _input(event):
 func reset_input():
 	current_input = "None"
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-# Frame-limited to 10 per second
-func _process(delta: float) -> void:
-	if elapsed_time > 0.1:
-		elapsed_time = 0.0
-		if playing == true:
-			# step all notes forward
-			for note_inst in ongoing_notes:
-				note_inst.advance()
-		# check if new notes need to be added
-		if playing == true:
-			check_current_cycle()
-			print(current_input)
-		cycle_num += 1
-	else:
-		elapsed_time += delta
+func _on_game_loop_timer_timeout() -> void:
+	if playing == true:
+		# step all notes forward
+		for note_inst in ongoing_notes:
+			note_inst.advance()
+	# check if new notes need to be added
+	if playing == true:
+		check_current_cycle()
+		# print(current_input)
+	# play music?
+	if (playing == true) and (cycle_num == 10):
+		play_music()
+		# print(cycle_num, "Playing Music")
+	if cycle_num % 10 == 0:
+		print("Tick")
+	cycle_num += 1
 
 func test():
 	#print(level_names)

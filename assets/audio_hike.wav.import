@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://creobrqpbkxmj"
-path="res://.godot/imported/hike.wav-071a06c3efc9048d12d535a2541a5a7f.sample"
+uid="uid://bfcrvs6vpivxr"
+path="res://.godot/imported/audio_hike.wav-0c366f3105753218cba36f6421726e1b.sample"
 
 [deps]
 
-source_file="res://assets/hike.wav"
-dest_files=["res://.godot/imported/hike.wav-071a06c3efc9048d12d535a2541a5a7f.sample"]
+source_file="res://assets/audio_hike.wav"
+dest_files=["res://.godot/imported/audio_hike.wav-0c366f3105753218cba36f6421726e1b.sample"]
 
 [params]
 

@@ -1,4 +1,5 @@
 Timer
+AudioStreamPlayer2D
 TextureRect
 AnimatedSprite2D
 Area2D

@@ -6,3 +6,9 @@
 [node name="Level_Manager" type="Node" unique_id=1620960934]
 script = ExtResource("1_fvluo")
 note_scene = ExtResource("2_3maf5")
+
+[node name="GameLoop_Timer" type="Timer" parent="." unique_id=1519502189]
+wait_time = 0.1
+autostart = true
+
+[connection signal="timeout" from="GameLoop_Timer" to="." method="_on_game_loop_timer_timeout"]

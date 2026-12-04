@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://c1fpeaj1ujfc1" path="res://assets/strings.png" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bava45nqvvuxk" path="res://hud.tscn" id="3_lquwl"]
 [ext_resource type="PackedScene" uid="uid://jjfmblhv5l7h" path="res://note.tscn" id="6_7mycd"]
+[ext_resource type="AudioStream" uid="uid://dto58d7pxdf5f" path="res://assets/audio_prancing.wav" id="7_5vw27"]
+[ext_resource type="AudioStream" uid="uid://bfcrvs6vpivxr" path="res://assets/audio_hike.wav" id="8_kek77"]
 
 [node name="Main" type="Node" unique_id=730373424]
 script = ExtResource("1_h2yge")
@@ -26,4 +28,8 @@ texture = ExtResource("3_7mycd")
 
 [node name="Note" parent="." unique_id=2106726604 instance=ExtResource("6_7mycd")]
 
-[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1607702098]
+[node name="music_prancing" type="AudioStreamPlayer2D" parent="." unique_id=1607702098]
+stream = ExtResource("7_5vw27")
+
+[node name="music_hike" type="AudioStreamPlayer2D" parent="." unique_id=515107498]
+stream = ExtResource("8_kek77")
