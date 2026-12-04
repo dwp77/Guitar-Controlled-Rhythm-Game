@@ -593,7 +593,7 @@ func show_tutorial_timing():
 	# Use the original note scene
 	var demo_note = note_scene.instantiate()
 	overlay.add_child(demo_note)
-	demo_note.set_type("3_2")
+	demo_note.set_type("3_2", false)
 
 	var sprite = demo_note.get_node("AnimatedSprite2D")
 

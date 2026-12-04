@@ -25,3 +25,5 @@ texture = ExtResource("3_7mycd")
 [node name="HUD" parent="." unique_id=1578539058 instance=ExtResource("3_lquwl")]
 
 [node name="Note" parent="." unique_id=2106726604 instance=ExtResource("6_7mycd")]
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1607702098]
