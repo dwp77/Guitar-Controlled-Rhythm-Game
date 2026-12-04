@@ -41,6 +41,12 @@ func play_level(lvl_num):
 	else:
 		score_adder = 1000000.0 / total_notes
 
+func indicate(note_spot):
+	var this_note = note_scene.instantiate()
+	add_child(this_note)
+	this_note.set_type(note_spot, true)
+
+
 func note_scored():
 	current_score += score_adder
 
@@ -65,7 +71,7 @@ func check_current_cycle():
 		var this_note = note_scene.instantiate()
 		add_child(this_note)
 		ongoing_notes.append(this_note)
-		this_note.set_type(new_note)
+		this_note.set_type(new_note, false)
 		
 		# Degugs
 		#print("Note object: ", this_note, " at ", ongoing_notes.find(this_note))
@@ -132,54 +138,81 @@ func load_levels():
 
 func _input(event):
 	if playing == true:
+		var action = false
 		if event.is_action_pressed("1"):
 			current_input = "1_1"
+			action = true
 		if event.is_action_pressed("2"):
 			current_input = "2_1"
+			action = true
 		if event.is_action_pressed("3"):
 			current_input = "3_1"
+			action = true
 		if event.is_action_pressed("4"):
 			current_input = "4_1"
+			action = true
 		if event.is_action_pressed("5"):
 			current_input = "5_1"
+			action = true
 		if event.is_action_pressed("6"):
 			current_input = "6_1"
+			action = true
 		if event.is_action_pressed("q"):
 			current_input = "1_2"
+			action = true
 		if event.is_action_pressed("w"):
 			current_input = "2_2"
+			action = true
 		if event.is_action_pressed("e"):
 			current_input = "3_2"
+			action = true
 		if event.is_action_pressed("r"):
 			current_input = "4_2"
+			action = true
 		if event.is_action_pressed("t"):
 			current_input = "5_2"
+			action = true
 		if event.is_action_pressed("y"):
 			current_input = "6_2"
+			action = true
 		if event.is_action_pressed("a"):
 			current_input = "1_3"
+			action = true
 		if event.is_action_pressed("s"):
 			current_input = "2_3"
+			action = true
 		if event.is_action_pressed("d"):
 			current_input = "3_3"
+			action = true
 		if event.is_action_pressed("f"):
 			current_input = "4_3"
+			action = true
 		if event.is_action_pressed("g"):
 			current_input = "5_3"
+			action = true
 		if event.is_action_pressed("h"):
 			current_input = "6_3"
+			action = true
 		if event.is_action_pressed("z"):
 			current_input = "1_4"
+			action = true
 		if event.is_action_pressed("x"):
 			current_input = "2_4"
+			action = true
 		if event.is_action_pressed("c"):
 			current_input = "3_4"
+			action = true
 		if event.is_action_pressed("v"):
 			current_input = "4_4"
+			action = true
 		if event.is_action_pressed("b"):
 			current_input = "5_4"
+			action = true
 		if event.is_action_pressed("n"):
 			current_input = "6_4"
+			action = true
+		if action ==  true:
+			indicate(current_input)
 
 func reset_input():
 	current_input = "None"

@@ -1,7 +1,7 @@
 extends Area2D
 class_name note
 
-var current_cycle
+var current_cycle = 0
 var note_type
 
 # Hardcoded Cycle Limit
@@ -10,14 +10,21 @@ var last_cycle = 10
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	current_cycle = 0
+	$"AnimatedSprite2D".hide()
 
-func set_type(note_ty):
+func set_type(note_ty, ind):
 	note_type = note_ty
-	$"AnimatedSprite2D".animation = "indicator"
-	$"AnimatedSprite2D".set_frame(current_cycle)
+	if ind == true:
+		$"AnimatedSprite2D".animation = "indicate"
+		$"AnimatedSprite2D".set_frame(0)
+		$"OneCycle".start()
+	else:
+		$"AnimatedSprite2D".animation = "instruction"
+		$"AnimatedSprite2D".set_frame(current_cycle)
 	if note_type == "END":
 		$"AnimatedSprite2D".hide()
 	else:
+		$"AnimatedSprite2D".show()
 		# Set Location!
 		var string = int(note_type[0])
 		var fret = int(note_type[2])
@@ -63,3 +70,6 @@ func finish():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	pass
+
+func _on_one_cycle_timeout() -> void:
+	queue_free()

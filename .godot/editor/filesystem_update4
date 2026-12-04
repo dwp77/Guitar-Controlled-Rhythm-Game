@@ -1,6 +1,4 @@
-res://main.tscn
-res://levels/level_00.ini
-res://levels/level_08.ini
+res://note.tscn
 res://level_manager.gd
 res://note.gd
-res://levels/level_01.ini
+res://main.tscn

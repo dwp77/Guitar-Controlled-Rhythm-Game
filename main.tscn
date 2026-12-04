@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ba5xfmiqu88ox" path="res://assets/background.png" id="2_lquwl"]
 [ext_resource type="Texture2D" uid="uid://c1fpeaj1ujfc1" path="res://assets/strings.png" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bava45nqvvuxk" path="res://hud.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://jjfmblhv5l7h" path="res://note.tscn" id="6_7mycd"]
 
 [node name="Main" type="Node" unique_id=730373424]
 script = ExtResource("1_h2yge")
@@ -22,3 +23,5 @@ texture = ExtResource("3_7mycd")
 [node name="Level_Manager" parent="." unique_id=1620960934 instance=ExtResource("2_1bvp3")]
 
 [node name="HUD" parent="." unique_id=1578539058 instance=ExtResource("3_lquwl")]
+
+[node name="Note" parent="." unique_id=2106726604 instance=ExtResource("6_7mycd")]
