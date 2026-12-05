@@ -5,7 +5,7 @@ var current_cycle = 0
 var note_type
 
 # Hardcoded Cycle Limit
-var last_cycle = 10
+var last_cycle = 13
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

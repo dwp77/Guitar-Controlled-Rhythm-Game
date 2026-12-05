@@ -58,9 +58,9 @@ func play_music():
 
 func stop_music():
 	if level_names[playing_level] == "Prancing in the Plains":
-		$"/root/Main/Prancing in the Plains".stop()
+		$"/root/Main/music_prancing".stop()
 	if level_names[playing_level] == "Hike":
-		$"/root/Main/Hike".stop()
+		$"/root/Main/music_hike".stop()
 	if level_names[playing_level] == "Sprout":
 		$"/root/Main/music_sprout".stop()
 

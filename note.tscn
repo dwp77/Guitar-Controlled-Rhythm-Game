@@ -28,7 +28,16 @@ animations = [{
 "texture": ExtResource("2_bx2cm")
 }, {
 "duration": 1.0,
+"texture": ExtResource("2_bx2cm")
+}, {
+"duration": 1.0,
 "texture": ExtResource("3_n1y5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n1y5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_robvq")
 }, {
 "duration": 1.0,
 "texture": ExtResource("4_robvq")
@@ -68,7 +77,7 @@ metadata/_edit_group_ = true
 z_index = 2
 z_as_relative = false
 sprite_frames = SubResource("SpriteFrames_doocs")
-animation = &"indicate"
+animation = &"instruction"
 
 [node name="OneCycle" type="Timer" parent="." unique_id=587197266]
 wait_time = 0.1
