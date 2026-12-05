@@ -53,6 +53,8 @@ func play_music():
 		$"/root/Main/music_prancing".play()
 	if level_names[playing_level] == "Hike":
 		$"/root/Main/music_hike".play()
+	if level_names[playing_level] == "Sprout":
+		$"/root/Main/music_sprout".play()
 
 func stop_music():
 	var err = OK
