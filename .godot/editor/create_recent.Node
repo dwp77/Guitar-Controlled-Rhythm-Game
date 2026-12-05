@@ -1,7 +1,7 @@
 Timer
-AudioStreamPlayer2D
-TextureRect
 AnimatedSprite2D
+TextureRect
+AudioStreamPlayer2D
 Area2D
 Label
 Node

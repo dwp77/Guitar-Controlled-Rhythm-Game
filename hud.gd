@@ -63,9 +63,13 @@ func show_menu():
 
 func hide_level():
 	$"/root/Main/Strings".hide()
+	$"scorePanel".hide()
+	$"/root/Main/ScoreReward".hide()
+	$"/root/Main/Level_Manager/Reward_Timer".stop()
 
 func show_level():
 	$"/root/Main/Strings".show()
+	$"scorePanel".show()
 
 func left():
 	if playing == false:

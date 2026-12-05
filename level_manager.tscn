@@ -11,4 +11,8 @@ note_scene = ExtResource("2_3maf5")
 wait_time = 0.1
 autostart = true
 
+[node name="Reward_Timer" type="Timer" parent="." unique_id=569105409]
+wait_time = 0.5
+
 [connection signal="timeout" from="GameLoop_Timer" to="." method="_on_game_loop_timer_timeout"]
+[connection signal="timeout" from="Reward_Timer" to="." method="_on_reward_timer_timeout"]

@@ -1,22 +1,25 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1796485260
+::res://::1796487894
 export_presets.cfg::TextFile::-1::1796484436::0::1::::<><><>0<>0<><>::
-hud.gd::GDScript::7992653782830389180::1796238214::0::1::::<>CanvasLayer<><>0<>0<><>::
-hud.tscn::PackedScene::2429826001090439200::1796482766::0::1::::<><><>0<>0<><>::uid://dl4x3td16574c::::res://hud.gd<>uid://bn1makbnhmjvi::::res://assets/panel.png<>uid://brm731sj6y7yc::::res://assets/arrow_right.png<>uid://dyu2ecpa55unb::::res://assets/arrow_left.png<>uid://b5xn0g6oy3jo1::::res://assets/arrow_play.png
+hud.gd::GDScript::7992653782830389180::1796486040::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.tscn::PackedScene::2429826001090439200::1796486040::0::1::::<><><>0<>0<><>::uid://dl4x3td16574c::::res://hud.gd<>uid://bn1makbnhmjvi::::res://assets/panel.png<>uid://brm731sj6y7yc::::res://assets/arrow_right.png<>uid://dyu2ecpa55unb::::res://assets/arrow_left.png<>uid://b5xn0g6oy3jo1::::res://assets/arrow_play.png
 icon.svg::CompressedTexture2D::1035926877826101538::1796058488::1796415787::1::::<><><>0<>0<>7e46030f3793a933c4c766784205b5cc<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-level_manager.gd::GDScript::7489478233035774590::1796484116::0::1::::<>Node<><>0<>0<><>::
+level_manager.gd::GDScript::7489478233035774590::1796485794::0::1::::<>Node<><>0<>0<><>::
 level_manager.tscn::PackedScene::8749834136370818907::1796482690::0::1::::<><><>0<>0<><>::uid://dex7u21yvlyhi::::res://level_manager.gd<>uid://jjfmblhv5l7h::::res://note.tscn
 main.gd::GDScript::6682605826949456396::1796173666::0::1::::<>Node<><>0<>0<><>::
 main.tscn::PackedScene::6442272912532914805::1796418469::0::1::::<><><>0<>0<><>::uid://c2hdsoegh70wm::::res://main.gd<>uid://dwwqqwjoticoh::::res://level_manager.tscn<>uid://ba5xfmiqu88ox::::res://assets/background.png<>uid://c1fpeaj1ujfc1::::res://assets/strings.png<>uid://bava45nqvvuxk::::res://hud.tscn<>uid://jjfmblhv5l7h::::res://note.tscn<>uid://dto58d7pxdf5f::::res://assets/audio_prancing.wav<>uid://bfcrvs6vpivxr::::res://assets/audio_hike.wav
 note.gd::GDScript::7553558201511922893::1796413880::0::1::::note<>Area2D<><>0<>0<><>::
 note.tscn::PackedScene::650604076883023187::1796415906::0::1::::<><><>0<>0<><>::uid://dfu8888u7nvnx::::res://note.gd<>uid://dddy5vmh3ngnt::::res://assets/Note Animation/0.png<>uid://cysr8wjps8weu::::res://assets/Note Animation/1.png<>uid://bhyb4wd72kakg::::res://assets/Note Animation/2.png<>uid://dijppuiou5hn::::res://assets/Note Animation/3.png<>uid://c17nusfmkxljk::::res://assets/Note Animation/4.png<>uid://c6asefdsqm28o::::res://assets/Note Animation/5.png<>uid://cl2d80xwm2elm::::res://assets/Note Animation/6.png<>uid://77vi0is71uef::::res://assets/Note Animation/hit_note.png<>uid://deiw4bvpyg2ve::::res://assets/Note Animation/8.png<>uid://cfrfh1s5f5ae2::::res://assets/Note Animation/7.png<>uid://c07ogt6mtq1o7::::res://assets/Note Animation/9.png
-::res://assets/::1796416716
+::res://assets/::1796487998
 arrow_left.png::CompressedTexture2D::8886728483713649307::1796059406::1796064944::1::::<><><>0<>0<>b7f00b2abdf189a5b9276928768d9384<>res://.godot/imported/arrow_left.png-e21cfddaa3a10d21cb3935a08b616bf1.ctex::
 arrow_play.png::CompressedTexture2D::4540401010629351034::1796059509::1796064944::1::::<><><>0<>0<>49edd6cf41ce74c93db8e99d9a8e2cc5<>res://.godot/imported/arrow_play.png-0fc8c9d3735e8b38578fe55982486c5b.ctex::
 arrow_right.png::CompressedTexture2D::3606397898451142402::1796059406::1796064944::1::::<><><>0<>0<>bb6304e96a09196386ce490d56828ee1<>res://.godot/imported/arrow_right.png-97e73a9c71c3b12ff2cef4a1a36b9cfb.ctex::
 audio_hike.wav::AudioStreamWAV::2742564342224183171::1796415922::1796416710::1::::<><><>0<>0<>7c06df3a38f29b0505f4aa3ecdd8d161<>res://.godot/imported/audio_hike.wav-0c366f3105753218cba36f6421726e1b.sample::
 audio_prancing.wav::AudioStreamWAV::8523632017456794365::1796412870::1796416716::1::::<><><>0<>0<>14d45acf94b34fb1e999760f6381ae12<>res://.godot/imported/audio_prancing.wav-5141f3b3ebc00d2210f7c26f188328b6.sample::
 background.png::CompressedTexture2D::2449758079511713727::1796059103::1796064944::1::::<><><>0<>0<>71bec063d8e83b37fde835bafad260e6<>res://.godot/imported/background.png-1fdba8b6a966ce2c2ffc607f7c096e95.ctex::
+blank.png::CompressedTexture2D::2909993751658481988::1796487998::1796487998::1::::<><><>0<>0<>9d942f0962c016e1fddbb7bf855cafc5<>res://.godot/imported/blank.png-15e8cde9e53c64a1da7cd6353c9d4ec3.ctex::
+hit1.png::CompressedTexture2D::7227254400351551222::1796487998::1796487998::1::::<><><>0<>0<>dc0b4e5eebc1ccc2c35d4b9f922c570c<>res://.godot/imported/hit1.png-9d89994927a72e63cfaed98d99175aa1.ctex::
+hit2.png::CompressedTexture2D::2075695912876875871::1796487998::1796487998::1::::<><><>0<>0<>1ffd4ca0d55ef8f71f2694e5127ff37a<>res://.godot/imported/hit2.png-3749b6b68d18ecfff2ba8c2ef7fffb65.ctex::
 panel.png::CompressedTexture2D::3353278603885077286::1796058975::1796064944::1::::<><><>0<>0<>15006afa6ae7b4cf98b4c111987edb2b<>res://.godot/imported/panel.png-98abd75f17820992d19abbe4c1e458c7.ctex::
 strings.png::CompressedTexture2D::6608991103924106618::1796063274::1796064944::1::::<><><>0<>0<>a4967251f3f60abc66a2003a9cca3a05<>res://.godot/imported/strings.png-201ab25a4dc76c7828e661d0d790b59f.ctex::
 ::res://assets/Note Animation/::1796413019
@@ -32,7 +35,7 @@ strings.png::CompressedTexture2D::6608991103924106618::1796063274::1796064944::1
 9.png::CompressedTexture2D::6594484345532948948::1796236039::1796236040::1::::<><><>0<>0<>27af1137bcfc050cfa399f4a6d44eac4<>res://.godot/imported/9.png-72d1301ab25d70f4fdeecdca807971b3.ctex::
 hit_note.png::CompressedTexture2D::2313393754050118509::1796236039::1796412950::1::::<><><>0<>0<>976693ba418fd41d17d339ba4bb8be3f<>res://.godot/imported/hit_note.png-b356453641aa9711a5ff1ab2f343e189.ctex::
 ::res://levels/::1796482762
-level_00.ini::TextFile::-1::1796484156::0::1::::<><><>0<>0<><>::
+level_00.ini::TextFile::-1::1796486018::0::1::::<><><>0<>0<><>::
 level_01.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_02.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_03.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::

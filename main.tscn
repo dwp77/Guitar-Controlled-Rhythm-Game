@@ -8,6 +8,22 @@
 [ext_resource type="PackedScene" uid="uid://jjfmblhv5l7h" path="res://note.tscn" id="6_7mycd"]
 [ext_resource type="AudioStream" uid="uid://dto58d7pxdf5f" path="res://assets/audio_prancing.wav" id="7_5vw27"]
 [ext_resource type="AudioStream" uid="uid://bfcrvs6vpivxr" path="res://assets/audio_hike.wav" id="8_kek77"]
+[ext_resource type="Texture2D" uid="uid://da763au2k1gxa" path="res://assets/hit1.png" id="9_4c57u"]
+[ext_resource type="Texture2D" uid="uid://4tqn5evf6g4f" path="res://assets/hit2.png" id="10_efxa6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_flh6v"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": ExtResource("9_4c57u")
+}, {
+"duration": 0.5,
+"texture": ExtResource("10_efxa6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Main" type="Node" unique_id=730373424]
 script = ExtResource("1_h2yge")
@@ -33,3 +49,7 @@ stream = ExtResource("7_5vw27")
 
 [node name="music_hike" type="AudioStreamPlayer2D" parent="." unique_id=515107498]
 stream = ExtResource("8_kek77")
+
+[node name="ScoreReward" type="AnimatedSprite2D" parent="." unique_id=545228371]
+position = Vector2(403, 303)
+sprite_frames = SubResource("SpriteFrames_flh6v")

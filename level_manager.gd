@@ -70,6 +70,15 @@ func indicate(note_spot):
 
 func note_scored():
 	current_score += score_adder
+	$"/root/Main/HUD/scorePanel".hide()
+	$"/root/Main/ScoreReward".show()
+	$"/root/Main/ScoreReward".play()
+	$"Reward_Timer".start()
+
+func _on_reward_timer_timeout() -> void:
+	$"/root/Main/ScoreReward".hide()
+	$"/root/Main/HUD/scorePanel".show()
+	$"/root/Main/ScoreReward".stop()
 
 func check_scored(note_type, index):
 	#print(note_type, " at ", index)

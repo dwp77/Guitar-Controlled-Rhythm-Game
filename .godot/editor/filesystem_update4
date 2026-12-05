@@ -1,3 +1,5 @@
+res://hud.tscn
 res://hud.gd
 res://level_manager.gd
-res://hud.tscn
+res://level_manager.tscn
+res://main.tscn
