@@ -57,13 +57,12 @@ func play_music():
 		$"/root/Main/music_sprout".play()
 
 func stop_music():
-	var err = OK
 	if level_names[playing_level] == "Prancing in the Plains":
-		err = $"root/Main/Prancing in the Plains".stop()
+		$"/root/Main/Prancing in the Plains".stop()
 	if level_names[playing_level] == "Hike":
-		err = $"root/Main/Hike".stop()
-	if err != OK:
-		pass
+		$"/root/Main/Hike".stop()
+	if level_names[playing_level] == "Sprout":
+		$"/root/Main/music_sprout".stop()
 
 func indicate(note_spot):
 	var this_note = note_scene.instantiate()

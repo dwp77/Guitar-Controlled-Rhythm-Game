@@ -1,5 +1,2 @@
-res://hud.tscn
-res://hud.gd
 res://level_manager.gd
-res://level_manager.tscn
-res://main.tscn
+res://levels/level_03.ini
