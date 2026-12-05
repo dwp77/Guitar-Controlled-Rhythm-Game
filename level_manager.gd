@@ -252,8 +252,8 @@ func _on_game_loop_timer_timeout() -> void:
 	if (playing == true) and (cycle_num == 10):
 		play_music()
 		# print(cycle_num, "Playing Music")
-	if cycle_num % 10 == 0:
-		print("Tick")
+	# if cycle_num % 10 == 0:
+		# print("Tick")
 	cycle_num += 1
 
 func test():
