@@ -1,9 +1,10 @@
-78098b89c88a74ebe8c20117b8754620
-::res://::1796482757
+9cad1ddce9e5a63143ba340c9520626b
+::res://::1796484362
+export_presets.cfg::TextFile::-1::1796484207::0::1::::<><><>0<>0<><>::
 hud.gd::GDScript::7992653782830389180::1796238214::0::1::::<>CanvasLayer<><>0<>0<><>::
-hud.tscn::PackedScene::2429826001090439200::1796238214::0::1::::<><><>0<>0<><>::uid://dl4x3td16574c::::res://hud.gd<>uid://bn1makbnhmjvi::::res://assets/panel.png<>uid://brm731sj6y7yc::::res://assets/arrow_right.png<>uid://dyu2ecpa55unb::::res://assets/arrow_left.png<>uid://b5xn0g6oy3jo1::::res://assets/arrow_play.png
+hud.tscn::PackedScene::2429826001090439200::1796482766::0::1::::<><><>0<>0<><>::uid://dl4x3td16574c::::res://hud.gd<>uid://bn1makbnhmjvi::::res://assets/panel.png<>uid://brm731sj6y7yc::::res://assets/arrow_right.png<>uid://dyu2ecpa55unb::::res://assets/arrow_left.png<>uid://b5xn0g6oy3jo1::::res://assets/arrow_play.png
 icon.svg::CompressedTexture2D::1035926877826101538::1796058488::1796415787::1::::<><><>0<>0<>7e46030f3793a933c4c766784205b5cc<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-level_manager.gd::GDScript::7489478233035774590::1796419250::0::1::::<>Node<><>0<>0<><>::
+level_manager.gd::GDScript::7489478233035774590::1796484116::0::1::::<>Node<><>0<>0<><>::
 level_manager.tscn::PackedScene::8749834136370818907::1796482690::0::1::::<><><>0<>0<><>::uid://dex7u21yvlyhi::::res://level_manager.gd<>uid://jjfmblhv5l7h::::res://note.tscn
 main.gd::GDScript::6682605826949456396::1796173666::0::1::::<>Node<><>0<>0<><>::
 main.tscn::PackedScene::6442272912532914805::1796418469::0::1::::<><><>0<>0<><>::uid://c2hdsoegh70wm::::res://main.gd<>uid://dwwqqwjoticoh::::res://level_manager.tscn<>uid://ba5xfmiqu88ox::::res://assets/background.png<>uid://c1fpeaj1ujfc1::::res://assets/strings.png<>uid://bava45nqvvuxk::::res://hud.tscn<>uid://jjfmblhv5l7h::::res://note.tscn<>uid://dto58d7pxdf5f::::res://assets/audio_prancing.wav<>uid://bfcrvs6vpivxr::::res://assets/audio_hike.wav
@@ -30,9 +31,10 @@ strings.png::CompressedTexture2D::6608991103924106618::1796063274::1796064944::1
 8.png::CompressedTexture2D::7457920095206129162::1796236039::1796236040::1::::<><><>0<>0<>28f55788e0e9acac546eebbaf178bab8<>res://.godot/imported/8.png-2fd9cce1eaca8981b236a0adf6fc4128.ctex::
 9.png::CompressedTexture2D::6594484345532948948::1796236039::1796236040::1::::<><><>0<>0<>27af1137bcfc050cfa399f4a6d44eac4<>res://.godot/imported/9.png-72d1301ab25d70f4fdeecdca807971b3.ctex::
 hit_note.png::CompressedTexture2D::2313393754050118509::1796236039::1796412950::1::::<><><>0<>0<>976693ba418fd41d17d339ba4bb8be3f<>res://.godot/imported/hit_note.png-b356453641aa9711a5ff1ab2f343e189.ctex::
-::res://levels/::1796482757
-level_00.ini::TextFile::-1::1796482535::0::1::::<><><>0<>0<><>::
+::res://levels/::1796482762
+level_00.ini::TextFile::-1::1796484156::0::1::::<><><>0<>0<><>::
 level_01.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
+level_02.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_03.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_04.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_05.ini::TextFile::-1::1796482684::0::1::::<><><>0<>0<><>::
@@ -41,4 +43,3 @@ level_07.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_08.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_09.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
 level_10.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::
-level_02.ini::TextFile::-1::1796417591::0::1::::<><><>0<>0<><>::

@@ -114,6 +114,7 @@ func level_ends():
 	stop_music()
 	set_level_score(level_paths[playing_level], current_score)
 	playing_level = "None"
+	print(current_score)
 	current_score = 0
 	$"/root/Main/HUD".go_to_menu()
 
