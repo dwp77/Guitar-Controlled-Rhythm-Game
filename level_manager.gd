@@ -114,9 +114,10 @@ func level_ends():
 	stop_music()
 	set_level_score(level_paths[playing_level], current_score)
 	playing_level = "None"
-	print(current_score)
+	# Show Score
+	# print(current_score)
+	$"/root/Main/HUD".go_to_score(current_score)
 	current_score = 0
-	$"/root/Main/HUD".go_to_menu()
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

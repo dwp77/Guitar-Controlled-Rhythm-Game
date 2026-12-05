@@ -1,6 +1,6 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1796484362
-export_presets.cfg::TextFile::-1::1796484207::0::1::::<><><>0<>0<><>::
+::res://::1796485260
+export_presets.cfg::TextFile::-1::1796484436::0::1::::<><><>0<>0<><>::
 hud.gd::GDScript::7992653782830389180::1796238214::0::1::::<>CanvasLayer<><>0<>0<><>::
 hud.tscn::PackedScene::2429826001090439200::1796482766::0::1::::<><><>0<>0<><>::uid://dl4x3td16574c::::res://hud.gd<>uid://bn1makbnhmjvi::::res://assets/panel.png<>uid://brm731sj6y7yc::::res://assets/arrow_right.png<>uid://dyu2ecpa55unb::::res://assets/arrow_left.png<>uid://b5xn0g6oy3jo1::::res://assets/arrow_play.png
 icon.svg::CompressedTexture2D::1035926877826101538::1796058488::1796415787::1::::<><><>0<>0<>7e46030f3793a933c4c766784205b5cc<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::

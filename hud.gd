@@ -3,6 +3,8 @@ extends CanvasLayer
 var playing
 var current_selected
 
+signal pressedDown
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	current_selected = 0
@@ -20,6 +22,30 @@ func go_to_menu():
 	$"/root/Main/bg".show()
 	$"/root/Main/Level_Manager".load_levels()
 	text_update()
+
+func go_to_score(score):
+	hide_level()
+	$"/root/Main/bg".show()
+	$"Panel".show()
+	$"Label".show()
+	var format_string = ""
+	if score == 0:
+		format_string = """
+		Your Score: %s/1000000
+		
+		Good Try!
+		"""
+	else:
+		format_string = """
+		Your Score: %s/1000000
+		
+		Good Job!
+		"""
+	var actual_string = format_string % [int(score)]
+	$"Label".text = actual_string
+	
+	await pressedDown
+	go_to_menu()
 
 func hide_menu():
 	$"Panel".hide()
@@ -75,11 +101,11 @@ func text_update():
 	var format_string = """
 	Level Name: %s
 	Level Difficulty: %s/5 Stars
-	Best Score: %s/1000000
+	Best Score: ERROR/1000000
 	
 	
 	(Use 'up arrow' to reset saved score)"""
-	var actual_string = format_string % [level_name, level_diff, int(level_clear)]
+	var actual_string = format_string % [level_name, level_diff] #, int(level_clear)]
 	$"Label".text = actual_string
 
 func _input(event):
@@ -89,5 +115,6 @@ func _input(event):
 		right()
 	if event.is_action_pressed("down"):
 		play()
+		pressedDown.emit()
 	if event.is_action_pressed("up"):
 		reset_score()
